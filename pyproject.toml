@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-resilience"
+version = "0.1.0"
+description = "Stability-based metrics and visualizations for LLM response resilience under semantics-preserving perturbations."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Esmaeil Rezaei", email = "ishmaelrezaei@gmail.com" }
+]
+keywords = [
+    "llm", "large-language-models", "evaluation",
+    "robustness", "resilience", "benchmark", "nlp", "sycophancy",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "seaborn>=0.12",
+    "sentence-transformers>=2.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pytest-cov", "build", "twine"]
+
+[project.urls]
+Homepage = "https://github.com/esmaeil-rezaei/llm-resilience-eval"
+Repository = "https://github.com/esmaeil-rezaei/llm-resilience-eval"
+Issues = "https://github.com/esmaeil-rezaei/llm-resilience-eval/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["llm_resilience*"]
